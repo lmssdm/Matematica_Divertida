@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_gradiente"
+    android:padding="30dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Matemática\nDivertida"
+        android:textAlignment="center"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="60dp"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="3"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnContagem"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Jogo de Contagem"
+        android:textColor="#2193b0"
+        android:textStyle="bold"
+        android:background="@drawable/bg_botao"
+        android:layout_marginBottom="20dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnAritmetica"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Aritmética Básica"
+        android:textColor="#2193b0"
+        android:textStyle="bold"
+        android:background="@drawable/bg_botao"
+        android:layout_marginBottom="20dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMaiorNumero"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Maior Número"
+        android:textColor="#2193b0"
+        android:textStyle="bold"
+        android:background="@drawable/bg_botao"/>
+
+</LinearLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradiente">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="20dp"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:elevation="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resolva a Conta"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#555555"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:id="@+id/txtEquacao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 + 0"
+            android:textSize="50sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="30dp"/>
+
+        <EditText
+            android:id="@+id/edtResposta"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#F0F0F0"
+            android:hint="Digite o resultado"
+            android:paddingStart="10dp"
+            android:inputType="numberSigned"
+            android:textAlignment="center"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnResponder"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CONFIRMAR"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"/>
+
+    </LinearLayout>
+
+</FrameLayout>
